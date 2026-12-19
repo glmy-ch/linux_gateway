@@ -1,0 +1,17 @@
+# 交叉编译工具链（约 880 MB，超出 GitHub 单文件限制，不入库）
+/toolchain/
+
+# 编译产物 / 可执行文件
+*.o
+*.a
+*.so
+*.so.*
+*.out
+/other
+/fork/other
+/ota_version_test
+/gateway_test
+/app_mqtt_test
+/app_device_test
+/ota_http_test
+/mqt_test
